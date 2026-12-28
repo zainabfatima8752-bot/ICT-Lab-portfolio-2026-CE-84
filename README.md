@@ -7,11 +7,12 @@
 ## Snap_programming
 - Lab Task 3
 - Lab Task 4(1)
+- Lab Task 4(2)
 - Lab Task 5
 - Lab Task 6
-## Purpose
+# Purpose
 The purpose of this repository is to organize, manage and present my ICT Lab work in a proper and symmetric way
-## Student Information
+# Student Information
 - **Name**: Zainab Fatima
 - **Roll number**: 2026-CE-84
 - **Department**: Computer Engineering
